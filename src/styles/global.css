@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* * Custom Global Styles
+ * Use CSS variables for easy theming and consistent styles.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #14b8a6; /* A teal color */
+  --color-primary-dark: #0d9488;
+  --color-text-base: #333;
+  --color-text-secondary: #6b7280;
+  --color-background: #f9fafb;
+
+  /* Fonts */
+  --font-inter: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-inter);
+  color: var(--color-text-base);
+  background-color: var(--color-background);
+}
+
+/* Custom base typography for better readability */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.75rem; }
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
